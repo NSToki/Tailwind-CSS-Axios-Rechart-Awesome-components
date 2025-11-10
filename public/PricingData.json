@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Fit",
+    "price": "$25/month",
+    "description": "Ideal for beginners starting their fitness journey.",
+    "features": [
+      "Access to gym equipment",
+      "5 days per week entry",
+      "Locker facility",
+      "1 free fitness consultation",
+      "Free Wi-Fi access",
+      "Access to cardio zone",
+      "Member discount on gym merchandise"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard Strength",
+    "price": "$45/month",
+    "description": "Perfect for regular gym-goers who want more variety.",
+    "features": [
+      "Unlimited gym access",
+      "Group fitness classes (Yoga, Zumba, HIIT)",
+      "Sauna & steam room access",
+      "Nutrition guide & meal plan tips",
+      "2 personal training sessions/month",
+      "Body composition analysis",
+      "Free guest pass (1 per month)",
+      "Access to gym events & workshops"
+    ],
+    "popular": true
+  },
+  {
+    "id": 3,
+    "name": "Pro Athlete",
+    "price": "$75/month",
+    "description": "Designed for serious athletes and fitness enthusiasts.",
+    "features": [
+      "24/7 gym access",
+      "All group & premium classes included",
+      "Personal trainer (weekly sessions)",
+      "Customized workout & diet plan",
+      "Free supplements starter pack",
+      "VIP locker & lounge access",
+      "Sports injury support & recovery guidance",
+      "Priority booking for events",
+      "Monthly physiotherapy session",
+      "Exclusive member community access"
+    ]
+  }
+]

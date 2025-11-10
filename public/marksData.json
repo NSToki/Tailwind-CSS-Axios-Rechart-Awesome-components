@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Alice",
+    "marks": {
+      "physics": 85,
+      "chemistry": 78,
+      "math": 92
+    }
+  },
+  {
+    "id": 2,
+    "name": "Bob",
+    "marks": {
+      "physics": 74,
+      "chemistry": 81,
+      "math": 88
+    }
+  },
+  {
+    "id": 3,
+    "name": "Charlie",
+    "marks": {
+      "physics": 90,
+      "chemistry": 84,
+      "math": 76
+    }
+  },
+  {
+    "id": 4,
+    "name": "Diana",
+    "marks": {
+      "physics": 67,
+      "chemistry": 72,
+      "math": 80
+    }
+  },
+  {
+    "id": 5,
+    "name": "Ethan",
+    "marks": {
+      "physics": 88,
+      "chemistry": 95,
+      "math": 91
+    }
+  },
+  {
+    "id": 6,
+    "name": "Fiona",
+    "marks": {
+      "physics": 79,
+      "chemistry": 68,
+      "math": 73
+    }
+  },
+  {
+    "id": 7,
+    "name": "George",
+    "marks": {
+      "physics": 92,
+      "chemistry": 89,
+      "math": 85
+    }
+  },
+  {
+    "id": 8,
+    "name": "Hannah",
+    "marks": {
+      "physics": 76,
+      "chemistry": 83,
+      "math": 90
+    }
+  },
+  {
+    "id": 9,
+    "name": "Ian",
+    "marks": {
+      "physics": 81,
+      "chemistry": 77,
+      "math": 69
+    }
+  },
+  {
+    "id": 10,
+    "name": "Julia",
+    "marks": {
+      "physics": 95,
+      "chemistry": 91,
+      "math": 87
+    }
+  }
+]
